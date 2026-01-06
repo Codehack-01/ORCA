@@ -1,0 +1,25 @@
+@font-face {
+    font-family: 'LostTumbler';
+    src: url(/LostTumbler.ttf);
+}
+
+@font-face {
+    font-family: 'Glitch';
+    src: url(/CHINESETAKEAWAY.ttf);
+}
+
+@font-face {
+    font-family: 'Glitchy';
+    src: url(/GlitchyDemoOutline.ttf);
+}
+
+
+/* @font-face{
+    font-family: 'thisCafe';
+    src:url(./ThisCafe.ttf);
+}
+
+
+h1 {
+    font-family: thisCafe;
+} */

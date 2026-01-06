@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+@import url(../public/font.css);
+
+
+body {
+      font-family: 'LostTumbler', sans-serif;
+}
+
+* {
+      scroll-behavior: smooth;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+      box-sizing: border-box;
+}
+
+/* 
+cream - #F4EB83
+purple - #C599E0
+green - #00A51A
+orange - #f77113
+yellow - #f2c53b
+       - #A6CDF4
+       - #A6CDF4
+       - #F59E96
+       - #FAC59F
+       - #EFF0F4
+       - #EF87CC
+
+ */
